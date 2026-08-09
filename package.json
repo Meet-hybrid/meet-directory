@@ -1,0 +1,29 @@
+{
+  "name": "meet-directory",
+  "version": "1.0.0",
+  "description": "Shared directory (users, groups, nested memberships) for the MEET Node.js rebuilds — the Node port of meet/directory (LDAP ORM, Ruby). One schema that meet-id, meet-map, and friends can all operate on.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "config/",
+    "lib/",
+    "db/"
+  ],
+  "scripts": {
+    "seed": "node db/seed.js",
+    "reset": "node db/seed.js --force",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "keywords": [
+    "meet",
+    "directory",
+    "ldap",
+    "users",
+    "groups",
+    "sqlite"
+  ],
+  "license": "MIT"
+}
